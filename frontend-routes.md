@@ -26,3 +26,5 @@ Render the following routes between `Header` and `Footer`:
   * `AnswerForm`
 * `/posts/:postId/edit`
   * `PostEdit`
+* `/search/` e.g. `search?q=what+is+the+difference`
+  * `SearchForm`
