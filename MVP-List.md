@@ -9,9 +9,13 @@ Stack Overflow is the largest question and answer community for developers to co
 * Show similar questions
 * Question validation: number of characters, quality standard, answer question first
 * Users can view a list questions
+* Bonus I: users can edit questions
+* Bonus II: add comments
 ### 4. Answer Questions
 * Logged in & Guest users can answer questions
 * Answer validations
+* Bonus I: users can edit answers
+* Bonus II: add comments
 ### 5. Search for Questions
 * Sort questions by votes
 * Filter by relevance, time, active, votes
