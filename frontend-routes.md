@@ -24,4 +24,5 @@ Render the following routes between `Header` and `Footer`:
   * `QuestionShow`
   * `AnswerShow`
   * `AnswerForm`
-
+* `/posts/:postId/edit`
+  * `PostEdit`
