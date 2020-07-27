@@ -3,7 +3,7 @@
 | column name   | data type| details                   |
 | ------------- |:--------:| -------------------------:|
 | id            | integer  | not null, primary key     |
-| display_name  | string   |                           |
+| display_name  | string   | not null                  |
 | email         | string   | not null, indexed, unique |
 | password_digest| string  | not null                 |
 | session_token | string   | not null, indexed, unique |
@@ -20,13 +20,11 @@
 | title         | string   | not null                  |
 | body          | string   | not null                  |
 | author_id     | integer  | not null, indexed, foreign key|
-| answer_id     | integer  | indexed, foreign key      |
 | created_at    | datetime | not null                  |
 | updated_at    | datetime | not null                  |
 
 * author_id references users
-* answer_id references answers
-* index on author_id, answer_id
+* index on author_id
 
 ## `answers`
 | column name   | data type| details                   |
