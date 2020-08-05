@@ -51,6 +51,5 @@
 * user_id references users
 * voteable_type and voteable_id reference to answers/questions
 * index on user_id
-* index on [voteable_type, voteable_id], unique: true
-
+* index on [voteable_type, voteable_id]
 
