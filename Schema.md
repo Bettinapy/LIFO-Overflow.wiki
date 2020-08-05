@@ -49,7 +49,7 @@
 | created_at    | datetime | not null                  |
 | updated_at    | datetime | not null                  |
 * user_id references users
-* answer_id references answers
+* voteable_type and voteable_id reference to answers/questions
 * index on user_id
 * index on [voteable_type, voteable_id], unique: true
 
