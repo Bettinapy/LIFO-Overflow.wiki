@@ -20,6 +20,6 @@ Stack Overflow is the largest question and answer community for developers to co
 * Sort questions by votes
 * Bonus III: Search by categories: Filter by relevance, time, active, votes
 * (if have time)search by different categories (e.g. tag, user, answers, score...)
-### 6. Upvote / Downvote Answer
-* Logged-in users can upvote/downvote answers
+### 6. Upvote / Downvote Answer & Questions
+* Logged-in users can upvote/downvote answers & questions (polymorphic)
 ### 7. A production README 
