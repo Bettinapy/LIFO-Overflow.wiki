@@ -3,7 +3,7 @@
 `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-`GET /api/users` - display all users
+`GET /api/users/:id` - display user
 <br>
 `POST /api/users` - sign up
 ### `session`
@@ -21,12 +21,15 @@
 <br>
 `DELETE /api/questions/:id` - remove a question
 ### `answers`
-`GET /api/questions/:id/answers` - returns question's answers
-<br>
 `POST /api/questions/:id/answers` - creates an answer
 <br>
 `PATCH /api/questions/:id/answers/:id` - edit an answer
 <br>
 `DELETE /api/questions/:id/answers/:id` - remove an answer
+### `vote`
+`POST /api/questions/:id/upvote` - upvote a question
+`POST /api/questions/:id/downvote` - downvote a question
+`POST /api/questions/:question_id/answers/:id/upvote` - upvote an answer
+`POST /api/questions/:question_id/answers/:id/downvote` - downvote an answer
 
 
