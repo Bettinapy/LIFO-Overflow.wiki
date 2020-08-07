@@ -10,6 +10,7 @@
       answerId: [3,5],
      upvoterId: [11,12],
    downvoterId: [13,15],
+         votes: 0
           }
     },
    answers: {
@@ -21,6 +22,7 @@
     questionId: 1,
      upvoterId: [14,15],
    downvoterId: [18,19],
+         votes: 0
           }
     }
      users: {
@@ -42,7 +44,7 @@
     login: ["Incorrect username/password combination"],
     questionForm: ["Question title cannot be blank"],
   },
-  session: { currentUserId: 1 }
+  session: { currenUserId: 1}
  } 
 
 ```
