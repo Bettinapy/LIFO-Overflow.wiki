@@ -13,8 +13,6 @@ Render the following routes between `Header` and `Footer`:
   * `SessionForm`
 * `/users/login`
   * `SessionForm`
-* `/users/logout`
-  * `SessionForm`
 * `/questions`
   * `QuestionIndex`
     * `QuestionIndexItem`
@@ -24,7 +22,7 @@ Render the following routes between `Header` and `Footer`:
   * `QuestionShow`
   * `AnswerShow`
   * `AnswerForm`
-* `/posts/:postId/edit`
-  * `PostEdit`
+* `/answers/:answerId/edit`
+  * `AnswerEdit`
 * `/search/` e.g. `search?q=what+is+the+difference`
   * `SearchForm`
