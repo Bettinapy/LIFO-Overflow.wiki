@@ -38,7 +38,7 @@
 * question_id references questions
 * index on author_id, question_id
 
-## `vote`
+## `vote` (polymorphic)
 | column name   | data type| details                   |
 | ------------- |:--------:| -------------------------:|
 | id            | integer  | not null, primary key     |
