@@ -1,19 +1,15 @@
 # Backend Routes
-## HTML
-`GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-`GET /api/users/:id` - display user
+`GET /api/users/current` - display the current user
 <br>
-`POST /api/users` - sign up
+`POST /api/users/register` - sign up
 ### `session`
-`POST /api/session` - log in
+`POST /api/users/login` - log in
+### `carrier_posts`
+`GET /api/carrier_posts`
 <br>
-`DELETE /api/session` - log out
-### `questions`
-`GET /api/questions` - returns relevant questions based on search request(filtered by data/params)
-<br>
-`GET /api/questions/:id` - returns question
+`GET /api/carrier_posts/:id` - returns question
 <br>
 `POST /api/questions` - creates a question
 <br>
